@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda
+.conda/
+.condarc
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data and results (adjust as needed)
+*.npy
+*.npz
+*.mat
+*.h5
+*.hdf5
+*.xdmf
+*.vtk
+*.vtu
+*.msh
+*.csv
+*.tsv
+*.dat
+*.out
+*.vtk
+results/
+outputs/
+
+# Temporary files
+*.tmp
+*.bak
+*~
